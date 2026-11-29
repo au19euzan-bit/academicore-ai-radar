@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-11-28T13:37:02Z",
+ "generatedAt": "2026-11-29T13:46:37Z",
  "items": [
+  {
+   "id": "willison-8b6b82f76dc9",
+   "sourceId": "willison",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "published": "2026-11-28T17:45:40Z",
+   "precision": "time",
+   "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously…",
+   "summary": "",
+   "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+   "videoId": null,
+   "addedAt": "2026-11-29T13:46:37Z"
+  },
+  {
+   "id": "willison-03ae51522c06",
+   "sourceId": "willison",
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "published": "2026-11-28T06:28:23Z",
+   "precision": "time",
+   "excerpt": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut …",
+   "summary": "",
+   "image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png",
+   "videoId": null,
+   "addedAt": "2026-11-29T13:46:37Z"
+  },
   {
    "id": "willison-c91c032e5231",
    "sourceId": "willison",
@@ -7200,32 +7226,6 @@
    "excerpt": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
    "summary": "",
    "image": "https://lh3.googleusercontent.com/wNhpZFcXYLXFb6alIt0H5NRvEoso2ONZDhPKz6MYEcGltHPbDeHddzkvv5GXl3abW1PZ5ci1Y9lKoYOIjMuHLxATXfWp88-Al6eEmDENrpejIFeimw=w528-h297-n-nu-rw-lo",
-   "videoId": null,
-   "addedAt": "2026-10-27T17:16:08Z"
-  },
-  {
-   "id": "bjet-66f68f56c3ad",
-   "sourceId": "bjet",
-   "title": "Connecting the dots to understand complex systems in education: A systematic review of psychological networks",
-   "url": "https://doi.org/10.1111/bjet.70091",
-   "published": "2026-09-30T09:00:00Z",
-   "precision": "day",
-   "excerpt": "Abstract Psychological networks have emerged as a robust methodology for examining complex systems. Although their use has become increasingly important in psychology and behavioural research, they remain underutilized in the field of educational research. Consequently, limited…",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-27T17:14:30Z"
-  },
-  {
-   "id": "cae-322a78f87bb7",
-   "sourceId": "cae",
-   "title": "Development and validation of a game-based assessment tool for computational thinking practices in lower primary students",
-   "url": "https://doi.org/10.1016/j.compedu.2026.105752",
-   "published": "2026-09-29T23:14:25Z",
-   "precision": "day",
-   "excerpt": "",
-   "summary": "",
-   "image": null,
    "videoId": null,
    "addedAt": "2026-10-27T17:16:08Z"
   }

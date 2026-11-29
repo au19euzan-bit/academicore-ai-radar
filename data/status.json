@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-11-28T13:37:02Z",
+ "lastRun": "2026-11-29T13:46:37Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -15,12 +15,12 @@
   "cae": {
    "ok": true,
    "new": 0,
-   "count": 21
+   "count": 20
   },
   "bjet": {
    "ok": true,
-   "new": 1,
-   "count": 12
+   "new": 0,
+   "count": 11
   },
   "ijaied": {
    "ok": true,
@@ -65,7 +65,7 @@
   "willison": {
    "ok": true,
    "new": 2,
-   "count": 104
+   "count": 106
   },
   "importai": {
    "ok": true,
@@ -103,8 +103,8 @@
    "count": 2
   },
   "alexander": {
-   "ok": true,
-   "new": 2,
+   "ok": false,
+   "note": "Okunamadı: https://bryanalexander.org/feed/ okunamadi: <urlopen error timed out>",
    "count": 6
   },
   "edsurge": {
