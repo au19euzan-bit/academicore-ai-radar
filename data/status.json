@@ -1,16 +1,16 @@
 {
- "lastRun": "2026-11-30T16:12:17Z",
+ "lastRun": "2026-12-01T23:10:49Z",
  "summaries": false,
  "sources": {
   "mollick": {
    "ok": true,
-   "new": 0,
-   "count": 2
+   "new": 1,
+   "count": 3
   },
   "mishra": {
    "ok": true,
-   "new": 2,
-   "count": 17
+   "new": 0,
+   "count": 15
   },
   "cae": {
    "ok": true,
@@ -39,8 +39,8 @@
   },
   "openai": {
    "ok": true,
-   "new": 0,
-   "count": 161
+   "new": 4,
+   "count": 162
   },
   "anthropic": {
    "ok": false,
@@ -49,13 +49,13 @@
   },
   "deepmind": {
    "ok": true,
-   "new": 0,
-   "count": 22
+   "new": 2,
+   "count": 24
   },
   "cicek": {
    "ok": true,
-   "new": 1,
-   "count": 101
+   "new": 4,
+   "count": 105
   },
   "erhan": {
    "ok": true,
@@ -64,23 +64,23 @@
   },
   "willison": {
    "ok": true,
-   "new": 3,
-   "count": 109
+   "new": 7,
+   "count": 116
   },
   "importai": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 9
   },
   "interconnects": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 10
   },
   "normaltech": {
    "ok": true,
    "new": 0,
-   "count": 5
+   "count": 4
   },
   "lilianweng": {
    "ok": true,
@@ -98,18 +98,18 @@
    "count": 7
   },
   "bali": {
-   "ok": false,
-   "note": "Okunamadı: https://blog.mahabali.me/feed/ okunamadi: The read operation timed out",
+   "ok": true,
+   "new": 0,
    "count": 2
   },
   "alexander": {
    "ok": false,
    "note": "Okunamadı: https://bryanalexander.org/feed/ okunamadi: <urlopen error timed out>",
-   "count": 6
+   "count": 5
   },
   "edsurge": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 36
   },
   "googleedu": {
@@ -120,7 +120,7 @@
   "caeai": {
    "ok": true,
    "new": 0,
-   "count": 3
+   "count": 2
   }
  }
 }
