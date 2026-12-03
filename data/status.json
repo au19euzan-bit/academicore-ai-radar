@@ -1,16 +1,16 @@
 {
- "lastRun": "2026-12-01T23:10:49Z",
+ "lastRun": "2026-12-03T04:20:06Z",
  "summaries": false,
  "sources": {
   "mollick": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 3
   },
   "mishra": {
    "ok": true,
-   "new": 0,
-   "count": 15
+   "new": 2,
+   "count": 17
   },
   "cae": {
    "ok": true,
@@ -20,7 +20,7 @@
   "bjet": {
    "ok": true,
    "new": 0,
-   "count": 11
+   "count": 10
   },
   "ijaied": {
    "ok": true,
@@ -39,8 +39,8 @@
   },
   "openai": {
    "ok": true,
-   "new": 4,
-   "count": 162
+   "new": 6,
+   "count": 168
   },
   "anthropic": {
    "ok": false,
@@ -49,23 +49,23 @@
   },
   "deepmind": {
    "ok": true,
-   "new": 2,
-   "count": 24
+   "new": 1,
+   "count": 25
   },
   "cicek": {
    "ok": true,
    "new": 4,
-   "count": 105
+   "count": 109
   },
   "erhan": {
    "ok": true,
-   "new": 0,
-   "count": 8
+   "new": 1,
+   "count": 9
   },
   "willison": {
    "ok": true,
-   "new": 7,
-   "count": 116
+   "new": 4,
+   "count": 120
   },
   "importai": {
    "ok": true,
@@ -74,8 +74,8 @@
   },
   "interconnects": {
    "ok": true,
-   "new": 0,
-   "count": 10
+   "new": 1,
+   "count": 11
   },
   "normaltech": {
    "ok": true,
@@ -94,8 +94,8 @@
   },
   "furze": {
    "ok": true,
-   "new": 0,
-   "count": 7
+   "new": 1,
+   "count": 8
   },
   "bali": {
    "ok": true,
@@ -103,14 +103,14 @@
    "count": 2
   },
   "alexander": {
-   "ok": false,
-   "note": "Okunamadı: https://bryanalexander.org/feed/ okunamadi: <urlopen error timed out>",
+   "ok": true,
+   "new": 0,
    "count": 5
   },
   "edsurge": {
    "ok": true,
-   "new": 0,
-   "count": 36
+   "new": 4,
+   "count": 40
   },
   "googleedu": {
    "ok": true,
@@ -119,8 +119,8 @@
   },
   "caeai": {
    "ok": true,
-   "new": 0,
-   "count": 2
+   "new": 1,
+   "count": 3
   }
  }
 }
