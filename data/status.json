@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-04T05:34:46Z",
+ "lastRun": "2026-12-05T13:45:57Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -9,8 +9,8 @@
   },
   "mishra": {
    "ok": true,
-   "new": 0,
-   "count": 17
+   "new": 1,
+   "count": 18
   },
   "cae": {
    "ok": true,
@@ -39,8 +39,8 @@
   },
   "openai": {
    "ok": true,
-   "new": 4,
-   "count": 171
+   "new": 2,
+   "count": 169
   },
   "anthropic": {
    "ok": false,
@@ -54,8 +54,8 @@
   },
   "cicek": {
    "ok": true,
-   "new": 4,
-   "count": 113
+   "new": 8,
+   "count": 121
   },
   "erhan": {
    "ok": true,
@@ -64,13 +64,13 @@
   },
   "willison": {
    "ok": true,
-   "new": 3,
-   "count": 123
+   "new": 4,
+   "count": 127
   },
   "importai": {
    "ok": true,
    "new": 0,
-   "count": 9
+   "count": 8
   },
   "interconnects": {
    "ok": true,
@@ -99,8 +99,8 @@
   },
   "bali": {
    "ok": true,
-   "new": 0,
-   "count": 2
+   "new": 1,
+   "count": 3
   },
   "alexander": {
    "ok": false,
@@ -109,18 +109,18 @@
   },
   "edsurge": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 40
   },
   "googleedu": {
    "ok": true,
    "new": 0,
-   "count": 22
+   "count": 11
   },
   "caeai": {
    "ok": true,
    "new": 0,
-   "count": 3
+   "count": 2
   }
  }
 }
