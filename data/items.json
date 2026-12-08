@@ -1,6 +1,71 @@
 {
- "generatedAt": "2026-12-07T16:17:39Z",
+ "generatedAt": "2026-12-08T15:56:16Z",
  "items": [
+  {
+   "id": "openai-9d8294588bf0",
+   "sourceId": "openai",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published": "2026-12-08T05:00:00Z",
+   "precision": "time",
+   "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "summary": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
+  },
+  {
+   "id": "caeai-c89301d77b11",
+   "sourceId": "caeai",
+   "title": "Privacy-preserving multimodal learning analytics for predicting cognitive engagement and emotional states",
+   "url": "https://doi.org/10.1016/j.caeai.2026.100704",
+   "published": "2026-12-08T01:19:37Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
+  },
+  {
+   "id": "willison-a941d232ddf2",
+   "sourceId": "willison",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "published": "2026-12-07T23:57:32Z",
+   "precision": "time",
+   "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two…",
+   "summary": "",
+   "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
+  },
+  {
+   "id": "interconnects-a472c2a4d613",
+   "sourceId": "interconnects",
+   "title": "RSI's human factors",
+   "url": "https://www.interconnects.ai/p/rsis-human-factors",
+   "published": "2026-12-07T22:01:39Z",
+   "precision": "time",
+   "excerpt": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+   "summary": "",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png",
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
+  },
+  {
+   "id": "willison-a465ea7fa9e6",
+   "sourceId": "willison",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "published": "2026-12-07T21:46:56Z",
+   "precision": "time",
+   "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live…",
+   "summary": "",
+   "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
+  },
   {
    "id": "cicek-140af8310b2a",
    "sourceId": "cicek",
@@ -39,6 +104,19 @@
    "image": "https://i4.ytimg.com/vi/Cthz3_Ysdb4/hqdefault.jpg",
    "videoId": "Cthz3_Ysdb4",
    "addedAt": "2026-12-07T16:17:39Z"
+  },
+  {
+   "id": "willison-370e6ca039d1",
+   "sourceId": "willison",
+   "title": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "published": "2026-12-07T07:03:41Z",
+   "precision": "time",
+   "excerpt": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the…",
+   "summary": "",
+   "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp",
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
   },
   {
    "id": "cicek-610330ad6ee9",
@@ -1222,6 +1300,19 @@
    "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
    "videoId": null,
    "addedAt": "2026-11-29T13:46:37Z"
+  },
+  {
+   "id": "caeai-d59ff1ee02fe",
+   "sourceId": "caeai",
+   "title": "Clarifying prompt engineering for direct user interactions with generative AI: An integrative review of prompting logics and the GRIP framework",
+   "url": "https://doi.org/10.1016/j.caeai.2026.100699",
+   "published": "2026-11-28T17:15:23Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
   },
   {
    "id": "caeai-05a191bc02e6",
@@ -3354,6 +3445,19 @@
    "image": "https://i3.ytimg.com/vi/zt7DxVyLgx8/hqdefault.jpg",
    "videoId": "zt7DxVyLgx8",
    "addedAt": "2026-11-13T12:38:21Z"
+  },
+  {
+   "id": "caeai-087913cd4dfe",
+   "sourceId": "caeai",
+   "title": "Demystifying AI literacy across developmental stages: An integrative review and the PACES framework",
+   "url": "https://doi.org/10.1016/j.caeai.2026.100693",
+   "published": "2026-11-13T01:07:14Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-08T15:56:16Z"
   },
   {
    "id": "willison-8d30336b14bf",
@@ -7696,110 +7800,6 @@
    "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJJbXBvcnQgQUkgIiwidGVtcGxhdGUiOiJoaWdod2F5IiwiZm9udCI6IiIsImJsb2dfaWQiOjEwNzM4NzM3fQ.5lSAiEzyUNRFqGNJt0fHiWtUevhr506J_0PofiEO9WIMQ",
    "videoId": null,
    "addedAt": "2026-10-30T12:55:35Z"
-  },
-  {
-   "id": "mishra-4d0522838656",
-   "sourceId": "mishra",
-   "title": "Acronym Chosen First",
-   "url": "https://punyamishra.com/2026/10/11/acronym-chosen-first/?utm_source=rss&utm_medium=rss&utm_campaign=acronym-chosen-first",
-   "published": "2026-10-11T20:46:46Z",
-   "precision": "time",
-   "excerpt": "AI Literacy is having its day in the sun. A quick google search will reveal at least 679 different frameworks from pretty much every organization, every state department of education and ed-tech company with a PDF budget. They may come with a list of competencies, a handful of…",
-   "summary": "",
-   "image": "https://punyamishra.com/wp-content/uploads/2026/10/acronymchosenfirt1.jpg",
-   "videoId": null,
-   "addedAt": "2026-10-27T17:14:30Z"
-  },
-  {
-   "id": "mishra-aa3520199274",
-   "sourceId": "mishra",
-   "title": "Even the Frayed Ends have Frayed Ends: Teaching & Learning with Incomplete Information",
-   "url": "https://punyamishra.com/2026/10/11/even-the-frayed-ends-have-frayed-ends-teaching-learning-with-incomplete-information/?utm_source=rss&utm_medium=rss&utm_campaign=even-the-frayed-ends-have-frayed-ends-teaching-learning-with-incomplete-information",
-   "published": "2026-10-11T15:47:50Z",
-   "precision": "time",
-   "excerpt": "A few weeks ago I wrote about Education by Design, the graduate seminar I taught at ASU last fall, and about the paper Emmanuel Adeloju, Lindsey McCaleb, Nicole Oster and I wrote describing it, “Designing in Uncertainty: The Course I Love to Teach”. One of the arguments in that…",
-   "summary": "",
-   "image": "https://punyamishra.com/wp-content/uploads/2026/10/frayed1.jpg",
-   "videoId": null,
-   "addedAt": "2026-10-27T17:14:30Z"
-  },
-  {
-   "id": "mishra-ff8dbcd74bf2",
-   "sourceId": "mishra",
-   "title": "The Crisis We Cultivated: Ed Tech’s Amnesia Problem",
-   "url": "https://punyamishra.com/2026/10/10/the-crisis-we-cultivated-ed-techs-amnesia-problem/?utm_source=rss&utm_medium=rss&utm_campaign=the-crisis-we-cultivated-ed-techs-amnesia-problem",
-   "published": "2026-10-11T02:04:57Z",
-   "precision": "time",
-   "excerpt": "The second of four editorials on the grand challenges facing technology and teacher education is now out in the Journal of Technology and Teacher Education. This one was led by Natalie Milman, with Jason Trumble, Andrea Harkins-Brown and me as co-authors. The first editorial…",
-   "summary": "",
-   "image": "https://punyamishra.com/wp-content/uploads/2026/10/cultivated1.jpg",
-   "videoId": null,
-   "addedAt": "2026-10-27T17:14:30Z"
-  },
-  {
-   "id": "cae-39fd1dd29184",
-   "sourceId": "cae",
-   "title": "Designing a pipeline linking professional development to AI-supported instructional practice",
-   "url": "https://doi.org/10.1016/j.compedu.2026.105764",
-   "published": "2026-10-10T06:29:14Z",
-   "precision": "day",
-   "excerpt": "",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-27T17:16:08Z"
-  },
-  {
-   "id": "cae-e64975c5e8d5",
-   "sourceId": "cae",
-   "title": "Disengaged conversational behaviors and learning in student-AI dialogues for mathematical problem solving",
-   "url": "https://doi.org/10.1016/j.compedu.2026.105766",
-   "published": "2026-10-10T06:29:05Z",
-   "precision": "day",
-   "excerpt": "",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-27T17:16:08Z"
-  },
-  {
-   "id": "interconnects-992438874f53",
-   "sourceId": "interconnects",
-   "title": "I expect rapid progress but not towards general superintelligence",
-   "url": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
-   "published": "2026-10-09T21:33:47Z",
-   "precision": "time",
-   "excerpt": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn’t really know why I doubted it.",
-   "summary": "",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/fe890df0-8dfe-4dfb-9fb9-659d721e2d76_3182x1790.png",
-   "videoId": null,
-   "addedAt": "2026-10-30T12:50:25Z"
-  },
-  {
-   "id": "openai-90995f7dbc9c",
-   "sourceId": "openai",
-   "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-   "url": "https://openai.com/index/asana-browser-agent",
-   "published": "2026-10-09T07:00:00Z",
-   "precision": "time",
-   "excerpt": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-29T11:06:24Z"
-  },
-  {
-   "id": "openai-edd58468d564",
-   "sourceId": "openai",
-   "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
-   "url": "https://openai.com/index/sophos",
-   "published": "2026-10-09T07:00:00Z",
-   "precision": "time",
-   "excerpt": "Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-29T11:06:24Z"
   }
  ]
 }
