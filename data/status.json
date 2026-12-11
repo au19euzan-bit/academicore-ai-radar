@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-10T20:14:41Z",
+ "lastRun": "2026-12-11T21:25:23Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -14,8 +14,8 @@
   },
   "cae": {
    "ok": true,
-   "new": 1,
-   "count": 16
+   "new": 0,
+   "count": 15
   },
   "bjet": {
    "ok": true,
@@ -40,7 +40,7 @@
   "openai": {
    "ok": true,
    "new": 4,
-   "count": 156
+   "count": 158
   },
   "anthropic": {
    "ok": false,
@@ -49,8 +49,8 @@
   },
   "deepmind": {
    "ok": true,
-   "new": 2,
-   "count": 22
+   "new": 1,
+   "count": 23
   },
   "cicek": {
    "ok": true,
@@ -60,12 +60,12 @@
   "erhan": {
    "ok": true,
    "new": 0,
-   "count": 9
+   "count": 8
   },
   "willison": {
    "ok": true,
-   "new": 5,
-   "count": 146
+   "new": 3,
+   "count": 145
   },
   "importai": {
    "ok": true,
@@ -74,7 +74,7 @@
   },
   "interconnects": {
    "ok": true,
-   "new": 0,
+   "new": 1,
    "count": 10
   },
   "normaltech": {
@@ -95,7 +95,7 @@
   "furze": {
    "ok": true,
    "new": 0,
-   "count": 7
+   "count": 6
   },
   "bali": {
    "ok": true,
@@ -103,24 +103,24 @@
    "count": 3
   },
   "alexander": {
-   "ok": true,
-   "new": 0,
+   "ok": false,
+   "note": "Okunamadı: https://bryanalexander.org/feed/ okunamadi: <urlopen error timed out>",
    "count": 5
   },
   "edsurge": {
    "ok": true,
    "new": 1,
-   "count": 38
+   "count": 39
   },
   "googleedu": {
    "ok": true,
    "new": 0,
-   "count": 11
+   "count": 10
   },
   "caeai": {
    "ok": true,
-   "new": 0,
-   "count": 5
+   "new": 1,
+   "count": 6
   }
  }
 }
