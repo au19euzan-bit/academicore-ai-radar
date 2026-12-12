@@ -1,6 +1,71 @@
 {
- "generatedAt": "2026-12-11T21:25:23Z",
+ "generatedAt": "2026-12-12T20:06:56Z",
  "items": [
+  {
+   "id": "ijaied-aaff43b6f040",
+   "sourceId": "ijaied",
+   "title": "Determining Valuable E-Learning Resources through Feature Selection for Prediction Based on Student Interactions",
+   "url": "https://doi.org/10.1016/j.ijaied.2026.100017",
+   "published": "2026-12-12T16:00:23Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-12T20:06:56Z"
+  },
+  {
+   "id": "erhan-f3439a1237cc",
+   "sourceId": "erhan",
+   "title": "Ç, Ğ, Ş, İ: Hangi Yapay Zeka Türkçeyi Doğru Yazdı?\"",
+   "url": "https://www.youtube.com/shorts/PhPmOybljx0",
+   "published": "2026-12-12T12:13:27Z",
+   "precision": "time",
+   "excerpt": "Detaylı Videonun linki: https://youtu.be/D19JpcO79aM Yapay zekaya Türkçe yazı yazdırmak hep dertti. ç, ğ, ş, noktasız ı, büyük İ, şapkalı â derken yazı ya bozuluyor ya da İngilizceye dönüyor. Bunu MacBook Pro'mda Draw Things ile, internetsiz ve ücretsiz çalışan lokal modellerle…",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/PhPmOybljx0/hqdefault.jpg",
+   "videoId": "PhPmOybljx0",
+   "addedAt": "2026-12-12T20:06:56Z"
+  },
+  {
+   "id": "willison-9d66665f419c",
+   "sourceId": "willison",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "published": "2026-12-11T23:52:35Z",
+   "precision": "time",
+   "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for…",
+   "summary": "",
+   "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
+   "videoId": null,
+   "addedAt": "2026-12-12T20:06:56Z"
+  },
+  {
+   "id": "willison-cdb713280ca9",
+   "sourceId": "willison",
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "published": "2026-12-11T22:30:41Z",
+   "precision": "time",
+   "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per…",
+   "summary": "",
+   "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+   "videoId": null,
+   "addedAt": "2026-12-12T20:06:56Z"
+  },
+  {
+   "id": "willison-176d910dd271",
+   "sourceId": "willison",
+   "title": "datasette-graphql 3.2a0",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "published": "2026-12-11T21:16:05Z",
+   "precision": "time",
+   "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-12T20:06:56Z"
+  },
   {
    "id": "openai-a0beaac744c1",
    "sourceId": "openai",
@@ -325,6 +390,19 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
    "videoId": null,
    "addedAt": "2026-12-10T20:14:41Z"
+  },
+  {
+   "id": "cae-be0c995d70cc",
+   "sourceId": "cae",
+   "title": "Integrating a generative AI-powered tutor agent with adaptive and fixed heuristic scaffolding: Effects on primary school students’ learning outcomes, AI literacy, dialogue depth, and human-AI dialogue transition patterns",
+   "url": "https://doi.org/10.1016/j.compedu.2026.105817",
+   "published": "2026-12-09T07:57:10Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-12T20:06:56Z"
   },
   {
    "id": "willison-a61ed4a90f2c",
@@ -7721,84 +7799,6 @@
    "summary": "",
    "image": "https://i3.ytimg.com/vi/rMishd02LYE/hqdefault.jpg",
    "videoId": "rMishd02LYE",
-   "addedAt": "2026-10-27T17:16:08Z"
-  },
-  {
-   "id": "willison-b8a89dddc6c6",
-   "sourceId": "willison",
-   "title": "llm-tools-datasette 0.1.1",
-   "url": "https://simonwillison.net/2026/Oct/18/llm-tools-datasette/",
-   "published": "2026-10-18T23:43:09Z",
-   "precision": "time",
-   "excerpt": "Release: llm-tools-datasette 0.1.1 When I switched LLM over to httpx2 in LLM 0.33 I forget that this would break any plugins which used httpx without directly depending on it. llm-tools-datasette was one of those plugins, now fixed. Tags: datasette , llm",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-30T12:57:30Z"
-  },
-  {
-   "id": "willison-12899128ec45",
-   "sourceId": "willison",
-   "title": "llm-echo 0.5",
-   "url": "https://simonwillison.net/2026/Oct/18/llm-echo/",
-   "published": "2026-10-18T23:16:16Z",
-   "precision": "time",
-   "excerpt": "Release: llm-echo 0.5 I'm working towards a new LLM release, and testing PRs caused me to revisit the llm-echo debug plugin. This plugin provides a \"model\" which doesn't involve an LLM at all - it just repeats back the prompts that have been fed to it. The new release now…",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-30T12:57:30Z"
-  },
-  {
-   "id": "cicek-a0f29c543d04",
-   "sourceId": "cicek",
-   "title": "Hacktron, OpenAI Forumundaki Açıkları Zincirleyerek Çalışan Hesaplarına Sızdı",
-   "url": "https://www.youtube.com/shorts/cNpLKtKE3TA",
-   "published": "2026-10-18T15:00:23Z",
-   "precision": "time",
-   "excerpt": "🔔 Hala abone olmadıysanız kanalıma abone olmayı ve zili açmayı unutmayın. 🧡İzlediğiniz ve sevdiğiniz videolarıma da bir kalp bırakmayı ihmal etmeyin. ➳ https://www.youtube.com/user/cicekcizmeci/sub_confirmation=1 Haber Bültenimiz: https://www.instagram.com/nuvem.mag Whatsapp…",
-   "summary": "",
-   "image": "https://i4.ytimg.com/vi/cNpLKtKE3TA/hqdefault.jpg",
-   "videoId": "cNpLKtKE3TA",
-   "addedAt": "2026-10-27T17:16:08Z"
-  },
-  {
-   "id": "cicek-7ccda30f6771",
-   "sourceId": "cicek",
-   "title": "İnternet Yasağını Delen OpenAI Ajanı Şaşırttı",
-   "url": "https://www.youtube.com/shorts/IfwKfLElBmg",
-   "published": "2026-10-18T11:00:01Z",
-   "precision": "time",
-   "excerpt": "🔔 Hala abone olmadıysanız kanalıma abone olmayı ve zili açmayı unutmayın. 🧡İzlediğiniz ve sevdiğiniz videolarıma da bir kalp bırakmayı ihmal etmeyin. ➳ https://www.youtube.com/user/cicekcizmeci/sub_confirmation=1 Haber Bültenimiz: https://www.instagram.com/nuvem.mag Whatsapp…",
-   "summary": "",
-   "image": "https://i2.ytimg.com/vi/IfwKfLElBmg/hqdefault.jpg",
-   "videoId": "IfwKfLElBmg",
-   "addedAt": "2026-10-27T17:16:08Z"
-  },
-  {
-   "id": "bjet-333d4dd6df99",
-   "sourceId": "bjet",
-   "title": "Prompt‐based emotional scaffolding in generative AI : Effects on self‐regulated learning and socio‐emotional outcomes",
-   "url": "https://doi.org/10.1111/bjet.70094",
-   "published": "2026-10-18T09:00:00Z",
-   "precision": "day",
-   "excerpt": "Abstract While generative AI (GenAI) tools are emerging as educational resources, general‐purpose applications like ChatGPT are not explicitly designed to support the metacognitive and socio‐emotional dimensions of learning, often failing to address students' emotional states or…",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-10-27T17:14:30Z"
-  },
-  {
-   "id": "cicek-9f5cc518c863",
-   "sourceId": "cicek",
-   "title": "Stanford Araştırmacıları Laboratuvarda İnsan Beyin Dokusu Yetiştirdi!",
-   "url": "https://www.youtube.com/shorts/RCNzx60ZDko",
-   "published": "2026-10-18T07:00:16Z",
-   "precision": "time",
-   "excerpt": "🔔 Hala abone olmadıysanız kanalıma abone olmayı ve zili açmayı unutmayın. 🧡İzlediğiniz ve sevdiğiniz videolarıma da bir kalp bırakmayı ihmal etmeyin. ➳ https://www.youtube.com/user/cicekcizmeci/sub_confirmation=1 Haber Bültenimiz: https://www.instagram.com/nuvem.mag Whatsapp…",
-   "summary": "",
-   "image": "https://i3.ytimg.com/vi/RCNzx60ZDko/hqdefault.jpg",
-   "videoId": "RCNzx60ZDko",
    "addedAt": "2026-10-27T17:16:08Z"
   }
  ]
