@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-12T20:06:56Z",
+ "lastRun": "2026-12-13T19:31:15Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -15,7 +15,7 @@
   "cae": {
    "ok": true,
    "new": 1,
-   "count": 16
+   "count": 17
   },
   "bjet": {
    "ok": true,
@@ -24,7 +24,7 @@
   },
   "ijaied": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 2
   },
   "unesco": {
@@ -35,7 +35,7 @@
   "oecd": {
    "ok": true,
    "new": 0,
-   "count": 3
+   "count": 2
   },
   "openai": {
    "ok": true,
@@ -55,17 +55,17 @@
   "cicek": {
    "ok": true,
    "new": 0,
-   "count": 126
+   "count": 124
   },
   "erhan": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 9
   },
   "willison": {
    "ok": true,
-   "new": 3,
-   "count": 146
+   "new": 2,
+   "count": 148
   },
   "importai": {
    "ok": true,
