@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-17T11:15:35Z",
+ "lastRun": "2026-12-18T10:48:15Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -14,12 +14,12 @@
   },
   "cae": {
    "ok": true,
-   "new": 2,
+   "new": 0,
    "count": 19
   },
   "bjet": {
    "ok": true,
-   "new": 2,
+   "new": 0,
    "count": 8
   },
   "ijaied": {
@@ -34,13 +34,13 @@
   },
   "oecd": {
    "ok": true,
-   "new": 0,
+   "new": 1,
    "count": 3
   },
   "openai": {
    "ok": true,
-   "new": 2,
-   "count": 148
+   "new": 1,
+   "count": 144
   },
   "anthropic": {
    "ok": false,
@@ -49,23 +49,23 @@
   },
   "deepmind": {
    "ok": true,
-   "new": 2,
+   "new": 0,
    "count": 27
   },
   "cicek": {
    "ok": true,
-   "new": 2,
-   "count": 129
+   "new": 3,
+   "count": 130
   },
   "erhan": {
    "ok": true,
-   "new": 0,
-   "count": 8
+   "new": 1,
+   "count": 9
   },
   "willison": {
    "ok": true,
-   "new": 3,
-   "count": 150
+   "new": 7,
+   "count": 154
   },
   "importai": {
    "ok": true,
@@ -98,8 +98,8 @@
    "count": 5
   },
   "bali": {
-   "ok": true,
-   "new": 0,
+   "ok": false,
+   "note": "Okunamadı: https://blog.mahabali.me/feed/ okunamadi: The read operation timed out",
    "count": 3
   },
   "alexander": {
@@ -114,8 +114,8 @@
   },
   "googleedu": {
    "ok": true,
-   "new": 1,
-   "count": 11
+   "new": 0,
+   "count": 9
   },
   "caeai": {
    "ok": true,
