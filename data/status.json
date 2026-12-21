@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-20T10:24:50Z",
+ "lastRun": "2026-12-21T12:20:54Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -14,8 +14,8 @@
   },
   "cae": {
    "ok": true,
-   "new": 1,
-   "count": 20
+   "new": 0,
+   "count": 19
   },
   "bjet": {
    "ok": true,
@@ -40,7 +40,7 @@
   "openai": {
    "ok": true,
    "new": 0,
-   "count": 145
+   "count": 142
   },
   "anthropic": {
    "ok": false,
@@ -54,8 +54,8 @@
   },
   "cicek": {
    "ok": true,
-   "new": 4,
-   "count": 131
+   "new": 5,
+   "count": 134
   },
   "erhan": {
    "ok": true,
@@ -64,8 +64,8 @@
   },
   "willison": {
    "ok": true,
-   "new": 2,
-   "count": 156
+   "new": 1,
+   "count": 157
   },
   "importai": {
    "ok": true,
@@ -74,7 +74,7 @@
   },
   "interconnects": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 10
   },
   "normaltech": {
@@ -109,13 +109,13 @@
   },
   "edsurge": {
    "ok": true,
-   "new": 0,
-   "count": 38
+   "new": 1,
+   "count": 39
   },
   "googleedu": {
    "ok": true,
    "new": 0,
-   "count": 8
+   "count": 7
   },
   "caeai": {
    "ok": true,
