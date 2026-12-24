@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-23T11:50:33Z",
+ "generatedAt": "2026-12-24T11:56:49Z",
  "items": [
+  {
+   "id": "willison-61a9eafa0d27",
+   "sourceId": "willison",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "published": "2026-12-23T23:55:15Z",
+   "precision": "time",
+   "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly…",
+   "summary": "",
+   "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
+   "videoId": null,
+   "addedAt": "2026-12-24T11:56:49Z"
+  },
   {
    "id": "willison-1fee6f221105",
    "sourceId": "willison",
@@ -39,6 +52,45 @@
    "image": "https://images.ctfassets.net/eflsecw4kznd/54drc1jYZHLd10g6cjBwmX/f2a96f6c02a29646370d13ea567d125f/shutterstock_2636542015.jpg?w=1200",
    "videoId": null,
    "addedAt": "2026-12-23T11:50:33Z"
+  },
+  {
+   "id": "openai-47c8b3394061",
+   "sourceId": "openai",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00Z",
+   "precision": "time",
+   "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "summary": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+   "videoId": null,
+   "addedAt": "2026-12-24T11:56:49Z"
+  },
+  {
+   "id": "openai-11af01232ac1",
+   "sourceId": "openai",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00Z",
+   "precision": "time",
+   "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "summary": "",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+   "videoId": null,
+   "addedAt": "2026-12-24T11:56:49Z"
+  },
+  {
+   "id": "edsurge-1898e9e71bbe",
+   "sourceId": "edsurge",
+   "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+   "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+   "published": "2026-12-23T00:00:00Z",
+   "precision": "time",
+   "excerpt": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more.",
+   "summary": "",
+   "image": "https://images.ctfassets.net/eflsecw4kznd/KqLUkiypLwxi58Y6b60IE/f9e762e2784dac43e1ea5a859d0f8aad/shutterstock_2280717453.jpg?w=1200",
+   "videoId": null,
+   "addedAt": "2026-12-24T11:56:49Z"
   },
   {
    "id": "willison-d9564597a0cb",
@@ -143,6 +195,19 @@
    "image": "https://i4.ytimg.com/vi/OExVNyWh2lk/hqdefault.jpg",
    "videoId": "OExVNyWh2lk",
    "addedAt": "2026-12-22T12:06:17Z"
+  },
+  {
+   "id": "caeai-f89c86928154",
+   "sourceId": "caeai",
+   "title": "Generative AI-Supported project-based learning for AI literacy: A scoping review based on the TEP-AIED model",
+   "url": "https://doi.org/10.1016/j.caeai.2026.100705",
+   "published": "2026-12-22T08:34:00Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-24T11:56:49Z"
   },
   {
    "id": "cicek-5d31aa8f89ac",
@@ -2262,6 +2327,19 @@
    "image": "https://images.ctfassets.net/eflsecw4kznd/2hQNyUll72dEuWg8sCzGY9/568a9b7ec8c7cbe1c686aadcdc22f422/shutterstock_2756234049.jpg?w=1200",
    "videoId": null,
    "addedAt": "2026-12-09T18:26:45Z"
+  },
+  {
+   "id": "edsurge-e9f0361e872b",
+   "sourceId": "edsurge",
+   "title": "News Roundup: Reading Rebounds, Middle Schools Stall and States Rebuild the Teacher Pipeline",
+   "url": "https://www.edsurge.com/news/news-roundup-reading-rebounds-middle-schools-stall-and-states-rebuild-the-teacher-pipeline",
+   "published": "2026-12-09T00:00:00Z",
+   "precision": "time",
+   "excerpt": "Elementary reading scores are finally recovering from the pandemic, but middle schoolers aren’t keeping pace. Meanwhile, districts are paying teachers ...",
+   "summary": "",
+   "image": "https://images.ctfassets.net/eflsecw4kznd/2ahZSSgOPEhdkehRio8AoG/b3661da9864644541126b35715e006a2/shutterstock_2515611325.jpg?w=1200",
+   "videoId": null,
+   "addedAt": "2026-12-24T11:56:49Z"
   },
   {
    "id": "willison-bbf2210fd873",
@@ -7718,84 +7796,6 @@
    "published": "2026-11-02T15:30:00Z",
    "precision": "time",
    "excerpt": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "openai-19244c7aa206",
-   "sourceId": "openai",
-   "title": "Introducing the Grid Protectors Program",
-   "url": "https://openai.com/index/grid-protectors-program",
-   "published": "2026-11-02T15:00:00Z",
-   "precision": "time",
-   "excerpt": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "importai-d5a96409c72a",
-   "sourceId": "importai",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "url": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/",
-   "published": "2026-11-02T14:30:54Z",
-   "precision": "time",
-   "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now LLMs are very bad at low-latency tasks:…Realtime-Bench says it’ll be a while till AI systems can…",
-   "summary": "",
-   "image": "https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/11/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-k8CSyA.png?resize=150%2C150&ssl=1",
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "willison-6bf0704cb5e2",
-   "sourceId": "willison",
-   "title": "The U.S. Census Bureau and “Super Intelligence”",
-   "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-   "published": "2026-11-02T13:31:26Z",
-   "precision": "time",
-   "excerpt": "I was reminded today of AI Adoption Rate Trending Down for Large Companies , a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used…",
-   "summary": "",
-   "image": "https://static.simonwillison.net/static/2026-11-01/5821A414-FAF6-4E61-B037-952C1FD80D39.png",
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "openai-ed4b58253682",
-   "sourceId": "openai",
-   "title": "LifeVal",
-   "url": "https://openai.com/index/lifeval",
-   "published": "2026-11-02T09:00:00Z",
-   "precision": "time",
-   "excerpt": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "edsurge-8ac10116a95f",
-   "sourceId": "edsurge",
-   "title": "Want Students to Think With AI? Raise the Stakes.",
-   "url": "https://www.edsurge.com/news/want-students-to-think-with-ai-raise-the-stakes",
-   "published": "2026-11-02T00:00:00Z",
-   "precision": "time",
-   "excerpt": "AI tutors won’t teach students to think until the conversation itself becomes the assessment.",
-   "summary": "",
-   "image": "https://images.ctfassets.net/eflsecw4kznd/CCUEYCRDA7BILdR8JrzpV/d1e450bcdd9ca365a0efe8a39801b246/shutterstock_2674609977.jpg?w=1200",
-   "videoId": null,
-   "addedAt": "2026-11-02T12:53:18Z"
-  },
-  {
-   "id": "openai-598c6194c0d3",
-   "sourceId": "openai",
-   "title": "Qodo builds context into AI code review with Codex",
-   "url": "https://openai.com/index/qodo-codex-plugin",
-   "published": "2026-11-02T00:00:00Z",
-   "precision": "time",
-   "excerpt": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
    "summary": "",
    "image": null,
    "videoId": null,
