@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-24T11:56:49Z",
+ "generatedAt": "2026-12-25T11:48:15Z",
  "items": [
+  {
+   "id": "willison-c8c84f9757f2",
+   "sourceId": "willison",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "published": "2026-12-25T11:31:54Z",
+   "precision": "time",
+   "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…",
+   "summary": "",
+   "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+   "videoId": null,
+   "addedAt": "2026-12-25T11:48:15Z"
+  },
+  {
+   "id": "willison-bc6e3fc9b9f6",
+   "sourceId": "willison",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "published": "2026-12-24T22:58:15Z",
+   "precision": "time",
+   "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration…",
+   "summary": "",
+   "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+   "videoId": null,
+   "addedAt": "2026-12-25T11:48:15Z"
+  },
   {
    "id": "willison-61a9eafa0d27",
    "sourceId": "willison",
@@ -156,6 +182,19 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
    "videoId": null,
    "addedAt": "2026-12-23T11:50:33Z"
+  },
+  {
+   "id": "cae-62eae5d5a325",
+   "sourceId": "cae",
+   "title": "Empowering creative workflows: Supportive environments and student practice behaviors in animation education under human–AI co-creation",
+   "url": "https://doi.org/10.1016/j.compedu.2026.105829",
+   "published": "2026-12-22T17:43:30Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-25T11:48:15Z"
   },
   {
    "id": "deepmind-f3e7113f70ed",
@@ -507,6 +546,19 @@
    "image": "https://i2.ytimg.com/vi/AhTLFAEjHmI/hqdefault.jpg",
    "videoId": "AhTLFAEjHmI",
    "addedAt": "2026-12-20T10:24:50Z"
+  },
+  {
+   "id": "cae-ebdf4ad4c03b",
+   "sourceId": "cae",
+   "title": "What, not just where: A multimodal embedding approach to visual attention",
+   "url": "https://doi.org/10.1016/j.compedu.2026.105824",
+   "published": "2026-12-20T06:59:46Z",
+   "precision": "day",
+   "excerpt": "",
+   "summary": "",
+   "image": null,
+   "videoId": null,
+   "addedAt": "2026-12-25T11:48:15Z"
   },
   {
    "id": "willison-0aef20c228a3",
@@ -7748,58 +7800,6 @@
    "image": null,
    "videoId": null,
    "addedAt": "2026-11-04T12:32:55Z"
-  },
-  {
-   "id": "willison-10dab842bc68",
-   "sourceId": "willison",
-   "title": "llm 0.37",
-   "url": "https://simonwillison.net/2026/Nov/2/llm/",
-   "published": "2026-11-02T23:49:30Z",
-   "precision": "time",
-   "excerpt": "Release: llm 0.37 There's a lot of stuff in this new release of my LLM CLI tool and Python library, representing around two months of accumulated features and fixes. I added gpt-6.1-sol and gpt-6.1-terra , plus a new llm openai endpoint add command to make it easier to configure…",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "openai-6fd6ad7938fa",
-   "sourceId": "openai",
-   "title": "Rewarding defenders with bigger bug bounties",
-   "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-   "published": "2026-11-02T18:00:00Z",
-   "precision": "time",
-   "excerpt": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "openai-262cfa35f430",
-   "sourceId": "openai",
-   "title": "Preparing our next security sprint to harden OpenAI",
-   "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-   "published": "2026-11-02T18:00:00Z",
-   "precision": "time",
-   "excerpt": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
-  },
-  {
-   "id": "openai-de4cf53f9db9",
-   "sourceId": "openai",
-   "title": "Scaling Git at OpenAI",
-   "url": "https://openai.com/index/scaling-git-at-openai",
-   "published": "2026-11-02T15:30:00Z",
-   "precision": "time",
-   "excerpt": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-   "summary": "",
-   "image": null,
-   "videoId": null,
-   "addedAt": "2026-11-03T12:22:13Z"
   }
  ]
 }
