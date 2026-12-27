@@ -1,6 +1,19 @@
 {
- "generatedAt": "2026-12-26T11:16:12Z",
+ "generatedAt": "2026-12-27T11:26:55Z",
  "items": [
+  {
+   "id": "erhan-d3a530447c27",
+   "sourceId": "erhan",
+   "title": "Bir Mahalle Dönercisinin de Kendi 3D Oyunu Olabilir",
+   "url": "https://www.youtube.com/shorts/-KkqXf5YNJ0",
+   "published": "2026-12-26T17:12:31Z",
+   "precision": "time",
+   "excerpt": "Atoms.dev'i link üzerinden hemen ücretsiz deneyebilirsiniz. https://tinyurl.com/2x5tebfc (tanıtım) Oyun oynamak için: https://gecekusu.pub.atoms.world/ Detaylı Videonun linki: https://youtu.be/QZf8NZSVbXc Bir dönerci için telefondan oynanan 3D bir teslimat oyunu yaptım: Paket…",
+   "summary": "",
+   "image": "https://i2.ytimg.com/vi/-KkqXf5YNJ0/hqdefault.jpg",
+   "videoId": "-KkqXf5YNJ0",
+   "addedAt": "2026-12-27T11:26:55Z"
+  },
   {
    "id": "willison-12f54352f771",
    "sourceId": "willison",
@@ -65,6 +78,19 @@
    "image": null,
    "videoId": null,
    "addedAt": "2026-12-26T11:16:12Z"
+  },
+  {
+   "id": "willison-53c54162f591",
+   "sourceId": "willison",
+   "title": "datasette-sparklines 0.1",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "published": "2026-12-25T08:57:27Z",
+   "precision": "time",
+   "excerpt": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+   "summary": "",
+   "image": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
+   "videoId": null,
+   "addedAt": "2026-12-27T11:26:55Z"
   },
   {
    "id": "cae-d12b645b80fc",
@@ -7772,32 +7798,6 @@
    "excerpt": "A teacher pointing at a student's Chromebook screen while the student observes.",
    "summary": "",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Designing_responsible_AI_for_le.max-600x600.format-webp.webp",
-   "videoId": null,
-   "addedAt": "2026-11-04T12:32:55Z"
-  },
-  {
-   "id": "googleedu-3224a0f07efd",
-   "sourceId": "googleedu",
-   "title": "Expanding AI educator training to new countries",
-   "url": "https://blog.google/products-and-platforms/products/education/google-ai-educator-series-global-expansion-november-2026/",
-   "published": "2026-11-03T14:00:00Z",
-   "precision": "time",
-   "excerpt": "An illustration featuring a stylized globe in the center with network lines connecting points across the world to various colorful icon badges, including graduation caps, award ribbons, and stylized figures.",
-   "summary": "",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Regional_Blog_Header_Option_1.max-600x600.format-webp.webp",
-   "videoId": null,
-   "addedAt": "2026-11-04T12:32:55Z"
-  },
-  {
-   "id": "openai-26c6032e1d26",
-   "sourceId": "openai",
-   "title": "Accelerating engineering for the physical world",
-   "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-   "published": "2026-11-03T12:00:00Z",
-   "precision": "time",
-   "excerpt": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
-   "summary": "",
-   "image": null,
    "videoId": null,
    "addedAt": "2026-11-04T12:32:55Z"
   }
