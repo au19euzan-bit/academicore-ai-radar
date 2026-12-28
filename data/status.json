@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-27T11:26:55Z",
+ "lastRun": "2026-12-28T13:42:18Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -8,14 +8,14 @@
    "count": 3
   },
   "mishra": {
-   "ok": true,
-   "new": 0,
+   "ok": false,
+   "note": "Adres bir RSS akışı değil",
    "count": 12
   },
   "cae": {
    "ok": true,
-   "new": 0,
-   "count": 22
+   "new": 1,
+   "count": 23
   },
   "bjet": {
    "ok": true,
@@ -49,23 +49,23 @@
   },
   "deepmind": {
    "ok": true,
-   "new": 0,
+   "new": 1,
    "count": 26
   },
   "cicek": {
    "ok": true,
-   "new": 0,
-   "count": 133
+   "new": 2,
+   "count": 135
   },
   "erhan": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "count": 10
   },
   "willison": {
    "ok": true,
-   "new": 1,
-   "count": 160
+   "new": 3,
+   "count": 161
   },
   "importai": {
    "ok": true,
@@ -103,8 +103,8 @@
    "count": 3
   },
   "alexander": {
-   "ok": false,
-   "note": "Okunamadı: https://bryanalexander.org/feed/ okunamadi: <urlopen error timed out>",
+   "ok": true,
+   "new": 0,
    "count": 5
   },
   "edsurge": {
@@ -115,7 +115,7 @@
   "googleedu": {
    "ok": true,
    "new": 0,
-   "count": 5
+   "count": 1
   },
   "caeai": {
    "ok": true,
