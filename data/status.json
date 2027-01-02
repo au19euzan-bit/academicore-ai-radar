@@ -1,5 +1,5 @@
 {
- "lastRun": "2027-01-01T13:12:32Z",
+ "lastRun": "2027-01-02T11:46:22Z",
  "summaries": false,
  "sources": {
   "mollick": {
@@ -8,19 +8,19 @@
    "count": 3
   },
   "mishra": {
-   "ok": true,
-   "new": 1,
+   "ok": false,
+   "note": "Adres bir RSS akışı değil",
    "count": 14
   },
   "cae": {
    "ok": true,
    "new": 0,
-   "count": 24
+   "count": 23
   },
   "bjet": {
    "ok": true,
-   "new": 1,
-   "count": 11
+   "new": 0,
+   "count": 10
   },
   "ijaied": {
    "ok": true,
@@ -40,7 +40,7 @@
   "openai": {
    "ok": true,
    "new": 0,
-   "count": 127
+   "count": 124
   },
   "anthropic": {
    "ok": false,
@@ -54,18 +54,18 @@
   },
   "cicek": {
    "ok": true,
-   "new": 5,
-   "count": 142
+   "new": 3,
+   "count": 144
   },
   "erhan": {
    "ok": true,
-   "new": 0,
-   "count": 9
+   "new": 1,
+   "count": 10
   },
   "willison": {
    "ok": true,
-   "new": 3,
-   "count": 164
+   "new": 2,
+   "count": 165
   },
   "importai": {
    "ok": true,
@@ -98,14 +98,14 @@
    "count": 4
   },
   "bali": {
-   "ok": false,
-   "note": "Okunamadı: https://blog.mahabali.me/feed/ okunamadi: The read operation timed out",
+   "ok": true,
+   "new": 0,
    "count": 2
   },
   "alexander": {
-   "ok": false,
-   "note": "Okunamadı: https://bryanalexander.org/feed/ okunamadi: <urlopen error timed out>",
-   "count": 5
+   "ok": true,
+   "new": 1,
+   "count": 6
   },
   "edsurge": {
    "ok": true,
